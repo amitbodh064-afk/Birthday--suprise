@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Surprise 🎉</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle, #000000, #1a001a);
+    overflow: hidden;
+    font-family: Arial;
+    text-align: center;
+    color: white;
+}
+
+/* Text */
+h1 {
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    font-size: 42px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff00ff; }
+    to { text-shadow: 0 0 30px #ff1493; }
+}
+
+/* Balloons */
+.balloon {
+    width: 50px;
+    height: 70px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -100px;
+    animation: rise 8s infinite;
+}
+
+@keyframes rise {
+    0% { bottom: -100px; }
+    100% { bottom: 120%; }
+}
+
+/* Hearts */
+.heart {
+    position: absolute;
+    color: pink;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-800px); opacity: 0; }
+}
+
+/* Fireworks */
+.firework {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: yellow;
+    border-radius: 50%;
+    animation: explode 1.5s ease-out infinite;
+}
+
+@keyframes explode {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(10); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday Dear Komu 🎂</h1>
+
+<!-- Balloons -->
+<div class="balloon" style="left:10%; background:pink;"></div>
+<div class="balloon" style="left:30%; background:yellow;"></div>
+<div class="balloon" style="left:50%; background:cyan;"></div>
+<div class="balloon" style="left:70
